@@ -1,0 +1,11 @@
+{
+  "name": "apprentissage-ml",
+  "owner": { "name": "VOTRE NOM" },
+  "plugins": [
+    {
+      "name": "tuteur-ml",
+      "source": "./plugins/tuteur-ml",
+      "description": "Apprendre le ML et le Deep Learning pas à pas"
+    }
+  ]
+}
